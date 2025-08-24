@@ -1,0 +1,6 @@
+app:
+  env: dev
+  db_url: "sqlite:///./data/rgold.db"
+  price_refresh_minutes: 15
+  timezone: "Asia/Kolkata"
+  log_level: "INFO"

@@ -1,0 +1,9 @@
+policy:
+  rounding_style: "x99"
+  max_daily_change_pct: 5
+  min_margin_pct: 18
+  lifecycle_bands:
+    new: {min_disc_pct: 0, max_disc_pct: 10}
+    core: {min_disc_pct: 0, max_disc_pct: 30}
+    aged60: {min_disc_pct: 10, max_disc_pct: 40}
+    aged90: {min_disc_pct: 20, max_disc_pct: 60}
